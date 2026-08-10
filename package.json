@@ -1,0 +1,27 @@
+{
+  "name": "@mukeshmovaliya/api-response-formatter",
+  "version": "1.0.2",
+  "description": "Simple and type-safe API response formatter for Node.js and TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "api",
+    "response",
+    "formatter",
+    "typescript",
+    "nodejs",
+    "rest-api",
+    "nestjs"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
